@@ -1,5 +1,3 @@
-<head></head><h1 style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><span>QA Overview</span></h1>
-
 ## 1. Project Background
 
 The Digit Hub QA Testing Project is conducted to evaluate the quality of the application in a staging environment. The testing process focuses on identifying functional issues, usability concerns, compatibility problems, and accessibility barriers within the agreed testing scope.
