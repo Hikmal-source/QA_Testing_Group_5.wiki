@@ -31,16 +31,6 @@ The following activities are included, subject to the team's agreed feature scop
 - Basic accessibility checks.
 - Defect documentation, evidence collection, and result analysis.
 
-### 3.2 Out of Scope
-
-Unless explicitly approved, the following activities are excluded:
-
-- Production environment testing.
-- Load, stress, and performance testing.
-- Penetration testing or exploitation of security vulnerabilities.
-- Testing features outside the agreed scope.
-- Changes to application source code or production configuration.
-
 ## 4. Testing Environment
 
 | Item | Details |
